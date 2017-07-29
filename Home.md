@@ -4,5 +4,5 @@ The main part of this plugin is [`plugin.xml`](https://github.com/getgauge/Intel
 
 ## Components of Plugin
 
-* [Project Component](project_component)
-* [Module Component](module_component)
+* [Project Component](ProjectComponent)
+* [Module Component](ModuleComponent)
