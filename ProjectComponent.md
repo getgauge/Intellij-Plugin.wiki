@@ -1,5 +1,3 @@
-## Project Component
-
 ```
 <project-components>
     <component>
