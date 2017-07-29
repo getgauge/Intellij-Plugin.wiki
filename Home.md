@@ -6,3 +6,4 @@ The main part of this plugin is [`plugin.xml`](https://github.com/getgauge/Intel
 
 * [Project Component](ProjectComponent)
 * [Module Component](ModuleComponent)
+* [Syntax Highlighting](SyntaxHighlighting)
