@@ -1,1 +1,1 @@
-need to write
+This plugin use `flex` to parse the gauge specification and concept files. The files [SpecLexer](https://github.com/getgauge/Intellij-Plugin/blob/master/src/com/thoughtworks/gauge/lexer/_SpecLexer.flex) and [ConceptLexer](https://github.com/getgauge/Intellij-Plugin/blob/master/src/com/thoughtworks/gauge/lexer/_ConceptLexer.flex) defines the grammer.
