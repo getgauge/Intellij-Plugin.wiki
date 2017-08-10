@@ -9,3 +9,4 @@ All the meta info of plugin is in [`plugin.xml`](https://github.com/getgauge/Int
 * [Registering File Type](RegisterFileType)
 * [Syntax Highlighting](SyntaxHighlighting)
 * [Error Highlighting](ErrorHighlighting)
+* [Formating](SpecFormating)
