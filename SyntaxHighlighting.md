@@ -1,6 +1,6 @@
 # **Syntax Highlighting**
 
-When a file is opened in IntelliJ it checks the extension of file an activate the coresponding plugin.
+When a file is opened in IntelliJ it checks the extension of file an activate the coresponding plugin. IntelliJ asks plugin,s ParserDefinition for parser and lexer for that file. It parses the file and tokenize it using provied lexer. These token are used by plugin's SyntaxHighlighter to provide colours. 
 
 ##### File Types
 The class `com.thoughtworks.gauge.language.SpecFileTypeFactory` is registered in `plugin.xml` file of this plugin. It tells InteliJ about the supported file types by the plugin. This plugin supoorts `.spec`, `.md`, and `.cpt` extension. For more about IntelliJ file types Refer [this](http://www.jetbrains.org/intellij/sdk/docs/tutorials/custom_language_support/language_and_filetype.html).
@@ -15,3 +15,9 @@ _**Generated classes should not be changed manulaly**_.
 
 
 ##### ParserDefinition
+The classes `com.simpleplugin.SimpleParserDefinition` and `com.thoughtworks.gauge.parser.ConceptParserDefinition` are registered in this plugin's plugin.xml file. These class provides the appropriate parser and the lexer to intelliJ.
+
+##### Syntax Highlighter
+
+The classes `com.thoughtworks.gauge.highlight.SpecSyntaxHighlighterFactory` and `com.thoughtworks.gauge.highlight.ConceptSyntaxHighlighterFactory` provides colors to entities of `spec` and `cpt` files based on tokens.
+ 
