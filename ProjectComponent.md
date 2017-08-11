@@ -1,9 +1,0 @@
-```
-<project-components>
-    <component>
-        <implementation-class>com.thoughtworks.gauge.GaugeComponent</implementation-class>
-    </component>
-</project-components>
-```
-
-The class [`com.thoughtworks.gauge.GaugeComponent`](https://github.com/getgauge/Intellij-Plugin/blob/master/src/com/thoughtworks/gauge/GaugeComponent.java) tells IntelliJ that what it needs to do when a `GaugeProject` is opened or closed.
