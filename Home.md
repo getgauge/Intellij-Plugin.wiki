@@ -2,6 +2,24 @@ Welcome to the Gauge IntelliJ-Plugin wiki! Here we keep technical informations a
 
 Every IntelliJ plugins contain a [`plugin.xml`](https://github.com/getgauge/Intellij-Plugin/blob/master/resources/META-INF/plugin.xml) file which contains all the meta info and configurations about the plugin. To know more refer [this](http://www.jetbrains.org/intellij/sdk/docs/basics/plugin_structure/plugin_configuration_file.html). All the [extensions](http://www.jetbrains.org/intellij/sdk/docs/basics/plugin_structure/plugin_extensions_and_extension_points.html) and [actions](http://www.jetbrains.org/intellij/sdk/docs/basics/plugin_structure/plugin_actions.html) are registered in this file.
 
+**How to setup dev env for devlopment**
+
+###### prerequisites
+* Java
+* IntelliJ-Idea CE/UL
+* Gradle
+
+###### Steps
+
+* Install `Grammar Kit` , `PsiViewer` and `Jflex` plugins in IntelliJ.
+* Open the `IntelliJ-Plugin`  project in idea.
+* Install all gradle dependencies using gradle tasks.
+* To run Idea with this plugin install run `IntelliJ-Plugin [runIdea]` run configuration. It will launch a new instance of Idea with this plugin installed.
+* To debug this plugin put breakpoints where needed and run `IntelliJ-Plugin [runIdea]` run configuration in debug mode.
+
+
+
+
 **What's there in this plugin ?**
 * [Syntax Highlighting](SyntaxHighlighting)
 * [Creating a new Project]()
