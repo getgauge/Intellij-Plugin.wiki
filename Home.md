@@ -5,8 +5,8 @@ Every IntelliJ plugins contain a [`plugin.xml`](https://github.com/getgauge/Inte
 **How to setup dev env for devlopment**
 
 ###### prerequisites
-* Java
-* IntelliJ-Idea CE/UL
+* Java 8
+* IntelliJ-Idea CE/UL 2017
 * Gradle
 
 ###### Steps
