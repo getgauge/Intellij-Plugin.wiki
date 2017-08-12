@@ -24,3 +24,6 @@ The classes [`com.thoughtworks.gauge.highlight.SpecSyntaxHighlighterFactory`](ht
 ##### Color Setting Page
 The classes [`com.thoughtworks.gauge.highlight.SpecColorSettingsPage`](https://github.com/getgauge/Intellij-Plugin/blob/master/src/com/thoughtworks/gauge/highlight/SpecColorSettingsPage.java) and [`com.thoughtworks.gauge.highlight.ConceptColorSettingsPage`](https://github.com/getgauge/Intellij-Plugin/blob/master/src/com/thoughtworks/gauge/highlight/ConceptColorSettingsPage.java) are registerd as `colorSettingsPage` extension in plugin.xml. It gives the entities of file and which intelliJ shows in color setting editor as attributes. It also provides a demo text with color.
 
+The color setting page for `Specification` look like this :-
+
+![ColosrSettingPage](color.png)
