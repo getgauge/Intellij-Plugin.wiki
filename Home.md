@@ -9,6 +9,7 @@ Every IntelliJ plugins contain a [`plugin.xml`](https://github.com/getgauge/Inte
 * IntelliJ-Idea CE/UL 2017
 * Gradle
 
+To know more about `gradle` integration refer [this](http://www.jetbrains.org/intellij/sdk/docs/tutorials/build_system.html).
 ###### Steps
 
 * Install `Grammar Kit` , `PsiViewer` and `Jflex` plugins in IntelliJ.
