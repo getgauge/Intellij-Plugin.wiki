@@ -36,8 +36,8 @@ To provide dynamic args completion it gets the table from spec and adds all head
 
 ###### ConceptStaticArgCompletionProvider
 
-To provide ConceptStatic args completion it finds all ConceptStatic parameters used in that spec file and adds it to resultSet.
+To provide ConceptStatic args completion it finds all ConceptStatic parameters used in that concept file and adds it to resultSet.
 
 ###### ConceptDynamicArgCompletionProvider
 
-To provide ConceptDynamic args completion it finds all ConceptDynamic parameters used in that spec file and adds it to resultSet.
+To provide ConceptDynamic args completion it finds all ConceptDynamic parameters used in that concept file and adds it to resultSet.
