@@ -26,4 +26,4 @@ The classes [`com.thoughtworks.gauge.highlight.SpecColorSettingsPage`](https://g
 
 The color setting page for `Specification` look like this :-
 
-![ColosrSettingPage](color.png)
+![ColosrSettingPage](images/color.png)
