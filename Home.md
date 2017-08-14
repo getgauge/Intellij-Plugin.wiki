@@ -22,7 +22,7 @@ Every IntelliJ plugins contain a [`plugin.xml`](https://github.com/getgauge/Inte
 
 **What's there in this plugin ?**
 * [Syntax Highlighting](SyntaxHighlighting)
-* [Creating a new Project]()
+* [Creating a new Project](ProjectCreation)
 * [AutoCompletion of Steps and concepts]()
 * [Execution of Specs and Scenarios]()
 * [Find usages of Steps and concpets]()
