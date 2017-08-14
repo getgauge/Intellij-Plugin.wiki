@@ -12,8 +12,7 @@ Every IntelliJ plugins contain a [`plugin.xml`](https://github.com/getgauge/Inte
 ###### Steps
 
 * Install `Grammar Kit` , `PsiViewer` and `Jflex` plugins in IntelliJ.
-* Open the `IntelliJ-Plugin`  project in idea.
-* Install all gradle dependencies using gradle tasks.
+* Open the `IntelliJ-Plugin`  project in idea. `gradle` will automatically resolve the dependencies.
 * To run Idea with this plugin install run `IntelliJ-Plugin [runIdea]` run configuration. It will launch a new instance of Idea with this plugin installed.
 * To debug this plugin put breakpoints where needed and run `IntelliJ-Plugin [runIdea]` run configuration in debug mode.
 
