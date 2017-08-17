@@ -15,3 +15,19 @@ Annotating an unimplemented step -
 Annotating paramter count mismatch in step definition and implementation-
 
 ![parameter count mismatch](images/parameter_count_mismatch.png)
+
+
+##### StepAnnotator
+The class [`StepAnnotator`](https://github.com/getgauge/Intellij-Plugin/blob/master/src/com/thoughtworks/gauge/annotator/StepAnnotator.java) implements IntelliJ `Annotator` class which provides a method `annotate`. This class creates two type of annotations -
+* Blank Step
+* Undefined Step
+
+It checks if a step is empty then it annotate that line and shows a error `Step should not be blank`.
+If a step is not implemented it creates a error saying `Undefined Srep` and register a quick fix for it. Quick fix for a step is described in [Quick fix of unimplemetned steps](Quickfix) section.
+
+##### ParamAnnotator
+
+The class [`ParamAnnotator`](https://github.com/getgauge/Intellij-Plugin/blob/master/src/com/thoughtworks/gauge/annotator/ParamAnnotator.java) annotates the java implemtation of step if there is a mismatch between step params ans implementation params.
+It gets all step and matches the current steps parameters. 
+
+ 
