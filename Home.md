@@ -24,7 +24,7 @@ To know more about `gradle` integration refer [this](http://www.jetbrains.org/in
 * [Syntax Highlighting](SyntaxHighlighting)
 * [Creating a new Project](ProjectCreation)
 * [AutoCompletion of Steps and concepts](AutoCompletion)
-* [Error Highlighting]()
+* [Error Highlighting(Annotating)](ErrorHighlighting)
 * [Quick fix of unimplemetned steps]()
 * [Refactoring steps]()
 * [Extract steps to concept]()
